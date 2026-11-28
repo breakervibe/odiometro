@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-28T18:29-05:00",
+ "generado": "2026-11-28T18:46-05:00",
  "modelo": "claude-opus-5-5",
  "candidatas": {
   "Giovanna Ubidia": {
@@ -38,11 +38,6 @@
   },
   "Carla Larrea": {},
   "Cynthia Viteri": {
-   "0": {
-    "palabras": "guayaquil, menos, ciudad, adn, corrupta, drogadicta",
-    "firma": "57d68503fc11",
-    "texto": "Le atribuyen corrupción y procesos fiscales pendientes, cuestionan su gestión municipal en Guayaquil y su decisión durante la pandemia, y la descalifican con alusiones a consumo de drogas y a su edad, además de presentar su alianza con ADN como blanqueo de su imagen."
-   },
    "1": {
     "palabras": "avezada, campañas, gordita, políticas",
     "firma": "d851a8c021e1",
@@ -52,11 +47,6 @@
     "palabras": "peor, marido, colorada, quiero, municipio, trata",
     "firma": "42a7a90669d3",
     "texto": "Los mensajes le atribuyen haber colocado a su esposo en el municipio y haberse beneficiado de su gestión, la presentan como la peor alcaldesa de Guayaquil y la ridiculizan por su desempeño en el debate, con alusiones a su vida sentimental y a su supuesta inestabilidad."
-   },
-   "3": {
-    "palabras": "drogas, parálisis, problema, hablar, facial, adicción",
-    "firma": "ab8564723b43",
-    "texto": "Los mensajes centran el ataque en su rostro y su manera de hablar: atribuyen la parálisis facial que ella reconoció a procedimientos estéticos o a un supuesto derrame cerebral, y la ridiculizan por su apariencia física, desplazando la discusión de lo político a su cuerpo y su salud."
    }
   },
   "Fiorella Ycaza": {
