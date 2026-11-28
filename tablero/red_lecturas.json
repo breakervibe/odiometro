@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-28T17:43-05:00",
+ "generado": "2026-11-28T18:01-05:00",
  "modelo": "claude-opus-5-5",
  "candidatas": {
   "Giovanna Ubidia": {
@@ -38,10 +38,25 @@
   },
   "Carla Larrea": {},
   "Cynthia Viteri": {
+   "0": {
+    "palabras": "guayaquil, menos, ciudad, adn, corrupta, drogadicta",
+    "firma": "57d68503fc11",
+    "texto": "Le atribuyen corrupción y procesos fiscales pendientes, cuestionan su gestión municipal en Guayaquil y su decisión durante la pandemia, y la descalifican con alusiones a consumo de drogas y a su edad, además de presentar su alianza con ADN como blanqueo de su imagen."
+   },
    "1": {
     "palabras": "avezada, campañas, gordita, políticas",
     "firma": "d851a8c021e1",
     "texto": "Los mensajes asocian su figura con prácticas de campaña presentadas como calculadas o astutas, y combinan esa crítica con alusiones despectivas a su aspecto físico."
+   },
+   "2": {
+    "palabras": "peor, marido, colorada, quiero, municipio, trata",
+    "firma": "42a7a90669d3",
+    "texto": "Los mensajes le atribuyen haber colocado a su esposo en el municipio y haberse beneficiado de su gestión, la presentan como la peor alcaldesa de Guayaquil y la ridiculizan por su desempeño en el debate, con alusiones a su vida sentimental y a su supuesta inestabilidad."
+   },
+   "3": {
+    "palabras": "drogas, parálisis, problema, hablar, facial, adicción",
+    "firma": "ab8564723b43",
+    "texto": "Los mensajes centran el ataque en su rostro y su manera de hablar: atribuyen la parálisis facial que ella reconoció a procedimientos estéticos o a un supuesto derrame cerebral, y la ridiculizan por su apariencia física, desplazando la discusión de lo político a su cuerpo y su salud."
    }
   },
   "Fiorella Ycaza": {
@@ -82,6 +97,11 @@
     "firma": "72919a83d896",
     "texto": "La presentan como delincuente que debería estar en la cárcel y la asocian con corrupción, sobreprecios y cobro de diezmos atribuidos al correísmo. La atacan como parte de un grupo político descalificado en bloque, con insultos sobre su aspecto físico y connotación sexual."
    },
+   "2": {
+    "palabras": "correismo, prófugo, correa, candidatos, delincuencial, rafael",
+    "firma": "60968473b095",
+    "texto": "Los mensajes la presentan como pieza del correísmo, subordinada a Rafael Correa, a quien llaman prófugo, y extienden a ella y a los candidatos de la RC5 acusaciones de corrupción y criminalidad. También cuestionan su capacidad, calificando de irrealizable su propuesta vial."
+   },
    "3": {
     "palabras": "energía, eléctrica, pagar, gratis",
     "firma": "0d676a2044f4",
@@ -109,19 +129,19 @@
     "texto": "Le atribuyen haber obtenido de forma indebida un carnet de discapacidad para acceder a beneficios y ventajas en concursos, y cuestionan su idoneidad para la alcaldía. La desacreditan con burlas sobre su condición física, su apariencia y su afiliación correísta."
    },
    "1": {
-    "palabras": "correa, correismo, rafael, prófugo, apoyo",
-    "firma": "49044c73391b",
-    "texto": "La vinculan con el correísmo y con Rafael Correa, a quien presentan como su mentor y como prófugo condenado por corrupción, para descalificar su candidatura como apuesta oculta de ese movimiento, asociarla con una organización delictiva y desalentar el voto por ella."
+    "palabras": "correa, correismo, rafael, prófugo",
+    "firma": "005c27fd37ce",
+    "texto": "La presentan como pieza subordinada de Rafael Correa y del correísmo, al que describen como una organización criminal. Por esa afiliación le atribuyen complicidad con la corrupción y con redes delictivas, y la asocian con otros candidatos de ese movimiento para descalificarla como opción electoral."
    },
    "2": {
-    "palabras": "noboa, guayaquil, mejor, discapacitada, chimbadora, gobierno",
-    "firma": "2bca21dfce7f",
-    "texto": "La presentan como una candidata sin lealtad propia, subordinada al gobierno de Noboa, y le reprochan no haber defendido a Guayaquil ante el bloqueo. Le atribuyen vínculos con el correísmo y con la defensa de narcotraficantes, y cuestionan su capacidad y su respeto a la ley."
-   },
-   "3": {
     "palabras": "campaña, parece, pura, verdadera",
     "firma": "7d226fbd27ca",
     "texto": "La presentan como oportunista e insincera, que fingiría una imagen amable y críticas al municipio sólo por la campaña; cuestionan su discapacidad declarada, la acusan de dividir el voto de izquierda, de servir al gobierno y de financiamiento irregular."
+   },
+   "3": {
+    "palabras": "noboa, guayaquil, mejor, discapacitada, chimbadora, gobierno",
+    "firma": "18552a350c1b",
+    "texto": "La presentan como candidata subordinada al gobierno de Noboa y a ADN, acusándola de haber guardado silencio ante el bloqueo gubernamental a Guayaquil y la detención de su alcalde, y la descalifican como aspirante usada para dividir el voto, contrastándola con Fiorella Ycaza."
    },
    "4": {
     "palabras": "candidatos, bueno, queda, buena, papel",
