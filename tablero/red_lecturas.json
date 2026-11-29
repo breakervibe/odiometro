@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T13:32-05:00",
+ "generado": "2026-11-29T13:49-05:00",
  "modelo": "claude-opus-5-5",
  "candidatas": {
   "Giovanna Ubidia": {
@@ -43,11 +43,6 @@
     "firma": "d851a8c021e1",
     "texto": "Los mensajes asocian su figura con prácticas de campaña presentadas como calculadas o astutas, y combinan esa crítica con alusiones despectivas a su aspecto físico."
    },
-   "2": {
-    "palabras": "drogas, adn, parálisis, problema, hablar, facial",
-    "firma": "66e72b2c7fe9",
-    "texto": "Los mensajes se centran en su rostro y su forma de hablar: atribuyen la parálisis facial a retoques estéticos, especulan con un derrame cerebral y presentan su salud o su apariencia como prueba de incapacidad política, desplazando el debate hacia su cuerpo."
-   },
    "3": {
     "palabras": "peor, colorada, marido, municipio, trata, debate",
     "firma": "430cce06df42",
@@ -55,15 +50,15 @@
    }
   },
   "Fiorella Ycaza": {
+   "1": {
+    "palabras": "esposa, correista, delincuente, correístas, voten, rrupt",
+    "firma": "9d78693f2567",
+    "texto": "Los mensajes llaman a no votar por ella, la presentan como corrupta por su afiliación correísta y la descalifican a través de su esposo, al que describen como condenado por robo, para atribuirle que también robará en el cargo."
+   },
    "2": {
     "palabras": "marido, dinero, chimichurri, amante, paso, icaza",
     "firma": "c31404a3d398",
     "texto": "La vinculan con el caso por presunto lavado de dinero en que fue procesada la mujer señalada como amante de su esposo, le auguran prisión y atribuyen su candidatura a buscar inmunidad o vengarse de una infidelidad, presentándola como mujer engañada."
-   },
-   "3": {
-    "palabras": "prófugo, campaña, correa, contrabandista, política, delincuentes",
-    "firma": "9494a7b06f3d",
-    "texto": "La presentan como una candidata sin criterio propio, subordinada a Rafael Correa, a quien llaman prófugo, y la vinculan con el contrabando de combustible atribuido a su esposo y con lavado de activos. Cuestionan su experiencia para gobernar Guayaquil y piden su inhabilitación."
    },
    "4": {
     "palabras": "parada, chica, mal, idea",
@@ -90,11 +85,6 @@
   },
   "Yadira Bayas": {},
   "Roberta Zambrano": {
-   "0": {
-    "palabras": "esmeraldas, copiona, noboa, corrupta, política, debe",
-    "firma": "3dc6d63e51a1",
-    "texto": "La presentan como candidata corrupta del gobierno de Daniel Noboa, le atribuyen negociados, falta de gestión y pedidos de dinero a la ministra Nataly Morillo, la asocian con narcotráfico y lavado, e insinúan una relación sentimental con el presidente para desacreditarla."
-   },
    "1": {
     "palabras": "adn, parece, credibilidad",
     "firma": "4aebf052ce19",
