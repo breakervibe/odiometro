@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-28T19:56-05:00",
+ "generado": "2026-11-28T20:12-05:00",
  "modelo": "claude-opus-5-5",
  "candidatas": {
   "Giovanna Ubidia": {
@@ -118,20 +118,15 @@
     "firma": "09ab680c732e",
     "texto": "Le atribuyen haber obtenido de forma indebida un carnet de discapacidad para acceder a beneficios y ventajas en concursos, y cuestionan su idoneidad para la alcaldía. La desacreditan con burlas sobre su condición física, su apariencia y su afiliación correísta."
    },
-   "1": {
+   "2": {
     "palabras": "correa, correismo, rafael, prófugo",
     "firma": "005c27fd37ce",
     "texto": "La presentan como pieza subordinada de Rafael Correa y del correísmo, al que describen como una organización criminal. Por esa afiliación le atribuyen complicidad con la corrupción y con redes delictivas, y la asocian con otros candidatos de ese movimiento para descalificarla como opción electoral."
    },
-   "2": {
+   "3": {
     "palabras": "campaña, parece, pura, verdadera",
     "firma": "7d226fbd27ca",
     "texto": "La presentan como oportunista e insincera, que fingiría una imagen amable y críticas al municipio sólo por la campaña; cuestionan su discapacidad declarada, la acusan de dividir el voto de izquierda, de servir al gobierno y de financiamiento irregular."
-   },
-   "3": {
-    "palabras": "noboa, guayaquil, mejor, discapacitada, chimbadora, gobierno",
-    "firma": "18552a350c1b",
-    "texto": "La presentan como candidata subordinada al gobierno de Noboa y a ADN, acusándola de haber guardado silencio ante el bloqueo gubernamental a Guayaquil y la detención de su alcalde, y la descalifican como aspirante usada para dividir el voto, contrastándola con Fiorella Ycaza."
    },
    "4": {
     "palabras": "candidatos, bueno, queda, buena, papel",
