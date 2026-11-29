@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T11:19-05:00",
+ "generado": "2026-11-29T11:37-05:00",
  "modelo": "claude-opus-5-5",
  "candidatas": {
   "Giovanna Ubidia": {
@@ -55,30 +55,15 @@
    }
   },
   "Fiorella Ycaza": {
-   "0": {
-    "palabras": "esposa, prófugo, correista, campaña, delincuente, correístas",
-    "firma": "12a8e190f824",
-    "texto": "Los mensajes llaman a no votar por ella, la asocian con el correísmo y la presentan como corrupta por ser esposa de un hombre que describen como condenado por robo, a quien atribuyen una larga pena de prisión, y le adjudican la intención de seguir robando."
-   },
-   "1": {
-    "palabras": "guayaquil, propuestas, modelo, continuar, preguntas, correa",
-    "firma": "d42370618bf7",
-    "texto": "Cuestionan su capacidad para gobernar Guayaquil, alegando que evade preguntas, carece de propuestas, formación y experiencia, y rehúye espacios de debate. La presentan como candidata subordinada a Rafael Correa y sugieren que su esposo la asesoraría desde prisión."
-   },
    "2": {
     "palabras": "marido, dinero, chimichurri, amante, paso, icaza",
     "firma": "c31404a3d398",
     "texto": "La vinculan con el caso por presunto lavado de dinero en que fue procesada la mujer señalada como amante de su esposo, le auguran prisión y atribuyen su candidatura a buscar inmunidad o vengarse de una infidelidad, presentándola como mujer engañada."
    },
-   "3": {
+   "4": {
     "palabras": "parada, chica, mal, idea",
     "firma": "0bf693b27631",
     "texto": "Los mensajes la presentan como incapaz y sin preparación para el cargo: cuestionan su expresión en entrevistas, su desconocimiento de la administración pública y su falta de experiencia. Le atribuyen depender de asesores y la infantilizan, comparándola desfavorablemente con alcaldes anteriores de Guayaquil."
-   },
-   "4": {
-    "palabras": "tenía, dar, mujer, verdad",
-    "firma": "8b7f403fef47",
-    "texto": "Cuestionan su capacidad para gobernar, presentándola como dependiente de papeles leídos en el debate y sin dominio de los temas, con su condición de mujer como argumento. La vinculan con Rafael Correa y la Revolución Ciudadana, y a su esposo con el financiamiento de ese líder."
    }
   },
   "Sofía Espín": {
@@ -96,6 +81,11 @@
     "palabras": "correismo, prófugo, correa, candidatos, delincuencial, rafael",
     "firma": "60968473b095",
     "texto": "Los mensajes la presentan como pieza del correísmo, subordinada a Rafael Correa, a quien llaman prófugo, y extienden a ella y a los candidatos de la RC5 acusaciones de corrupción y criminalidad. También cuestionan su capacidad, calificando de irrealizable su propuesta vial."
+   },
+   "3": {
+    "palabras": "energía, eléctrica, pagar, gratis",
+    "firma": "0d676a2044f4",
+    "texto": "Ridiculizan la supuesta oferta de electricidad gratuita que atribuyen a Sofía Espín y Alberto Cajamarca, presentándola como engaño populista e incoherente con su discurso sobre los ricos, y la descalifican aludiendo a su destitución y vinculándola sexualmente con Jorge Glas."
    }
   },
   "Yadira Bayas": {},
