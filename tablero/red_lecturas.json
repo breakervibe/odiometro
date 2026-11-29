@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T12:47-05:00",
+ "generado": "2026-11-29T13:04-05:00",
  "modelo": "claude-opus-5-5",
  "candidatas": {
   "Giovanna Ubidia": {
@@ -38,11 +38,6 @@
   },
   "Carla Larrea": {},
   "Cynthia Viteri": {
-   "0": {
-    "palabras": "guayaquil, menos, ciudad, corrupta, vieja, mala",
-    "firma": "c08cd055997e",
-    "texto": "Rechazan que se la presente como la opción menos mala para Guayaquil: le atribuyen corrupción, procesos fiscales y mala gestión previa de la ciudad, y cuestionan su alianza con ADN, mientras refuerzan el ataque con alusiones a su edad, supuesto consumo de drogas, descalificaciones sexuales y su esposo."
-   },
    "1": {
     "palabras": "avezada, campañas, gordita, políticas",
     "firma": "d851a8c021e1",
@@ -81,11 +76,6 @@
     "palabras": "guayas, guayaquil, gobierno, correista, noboa, junto",
     "firma": "7c118f82a59c",
     "texto": "La presentan como figura correísta opuesta al gobierno de Noboa, le atribuyen una salida del cargo en 2018 por supuesta conspiración y cuestionan su candidatura en Guayas tachando de populistas sus propuestas sobre tarifas eléctricas y negando su conocimiento sobre emergencias climáticas."
-   },
-   "1": {
-    "palabras": "delincuentes, delincuente, ratas, miserables, cárcel, sinvergüenza",
-    "firma": "72919a83d896",
-    "texto": "La presentan como delincuente que debería estar en la cárcel y la asocian con corrupción, sobreprecios y cobro de diezmos atribuidos al correísmo. La atacan como parte de un grupo político descalificado en bloque, con insultos sobre su aspecto físico y connotación sexual."
    },
    "2": {
     "palabras": "correismo, prófugo, correa, candidatos, delincuencial, rafael",
