@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T05:47-05:00",
+ "generado": "2026-11-29T06:00-05:00",
  "modelo": "claude-opus-5-5",
  "candidatas": {
   "Giovanna Ubidia": {
@@ -38,10 +38,20 @@
   },
   "Carla Larrea": {},
   "Cynthia Viteri": {
+   "0": {
+    "palabras": "guayaquil, menos, ciudad, corrupta, vieja, mala",
+    "firma": "c08cd055997e",
+    "texto": "Rechazan que se la presente como la opción menos mala para Guayaquil: le atribuyen corrupción, procesos fiscales y mala gestión previa de la ciudad, y cuestionan su alianza con ADN, mientras refuerzan el ataque con alusiones a su edad, supuesto consumo de drogas, descalificaciones sexuales y su esposo."
+   },
    "1": {
     "palabras": "avezada, campañas, gordita, políticas",
     "firma": "d851a8c021e1",
     "texto": "Los mensajes asocian su figura con prácticas de campaña presentadas como calculadas o astutas, y combinan esa crítica con alusiones despectivas a su aspecto físico."
+   },
+   "2": {
+    "palabras": "peor, marido, colorada, municipio, trata, debate",
+    "firma": "430cce06df42",
+    "texto": "Le atribuyen haber favorecido a su esposo con un puesto en el municipio y beneficio económico, y descalifican su gestión como alcaldesa; además la atacan por su vida sentimental, ridiculizan su apariencia y estabilidad mental y celebran su supuesta derrota en el debate."
    },
    "3": {
     "palabras": "drogas, adn, parálisis, problema, hablar, facial",
@@ -50,6 +60,11 @@
    }
   },
   "Fiorella Ycaza": {
+   "0": {
+    "palabras": "esposa, prófugo, correista, campaña, delincuente, correístas",
+    "firma": "12a8e190f824",
+    "texto": "Los mensajes llaman a no votar por ella, la asocian con el correísmo y la presentan como corrupta por ser esposa de un hombre que describen como condenado por robo, a quien atribuyen una larga pena de prisión, y le adjudican la intención de seguir robando."
+   },
    "1": {
     "palabras": "guayaquil, propuestas, modelo, continuar, preguntas, correa",
     "firma": "d42370618bf7",
@@ -64,6 +79,11 @@
     "palabras": "parada, chica, mal, idea",
     "firma": "0bf693b27631",
     "texto": "Los mensajes la presentan como incapaz y sin preparación para el cargo: cuestionan su expresión en entrevistas, su desconocimiento de la administración pública y su falta de experiencia. Le atribuyen depender de asesores y la infantilizan, comparándola desfavorablemente con alcaldes anteriores de Guayaquil."
+   },
+   "4": {
+    "palabras": "tenía, dar, verdad, mujer",
+    "firma": "8b7f403fef47",
+    "texto": "Cuestionan su capacidad para gobernar, presentándola como dependiente de papeles leídos en el debate y sin dominio de los temas, con su condición de mujer como argumento. La vinculan con Rafael Correa y la Revolución Ciudadana, y a su esposo con el financiamiento de ese líder."
    }
   },
   "Sofía Espín": {
@@ -112,6 +132,11 @@
     "palabras": "discapacidad, carnet, lumbar, milagro, alguien, sale",
     "firma": "09ab680c732e",
     "texto": "Le atribuyen haber obtenido de forma indebida un carnet de discapacidad para acceder a beneficios y ventajas en concursos, y cuestionan su idoneidad para la alcaldía. La desacreditan con burlas sobre su condición física, su apariencia y su afiliación correísta."
+   },
+   "1": {
+    "palabras": "campaña, parece, odio, pura, cambia, verdadera",
+    "firma": "b94bca6faec6",
+    "texto": "La presentan como insincera, con una amabilidad fingida solo durante la campaña que ocultaría un carácter hostil, y le atribuyen un uso indebido de su carné de discapacidad. Además, la acusan de cambiar de postura frente al municipio y de buscar dividir el voto de la izquierda."
    },
    "2": {
     "palabras": "correa, correismo, rafael, prófugo",
