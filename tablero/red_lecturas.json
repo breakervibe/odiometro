@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T17:59-05:00",
+ "generado": "2026-11-29T18:14-05:00",
  "modelo": "claude-opus-5-5",
  "candidatas": {
   "Giovanna Ubidia": {
@@ -38,10 +38,20 @@
   },
   "Carla Larrea": {},
   "Cynthia Viteri": {
+   "0": {
+    "palabras": "guayaquil, menos, ciudad, corrupta, vieja, mala",
+    "firma": "4d972098c3a3",
+    "texto": "Rechazan su candidatura a la Alcaldía de Guayaquil: le atribuyen corrupción, procesos fiscales e incapacidad, y la responsabilizan del deterioro de la ciudad, presentando su alianza con ADN como un lavado de imagen. La descalifican además por su edad, con insinuaciones sexuales y de consumo de drogas, y a través de su esposo."
+   },
    "1": {
     "palabras": "avezada, campañas, gordita, políticas",
     "firma": "d851a8c021e1",
     "texto": "Los mensajes asocian su figura con prácticas de campaña presentadas como calculadas o astutas, y combinan esa crítica con alusiones despectivas a su aspecto físico."
+   },
+   "2": {
+    "palabras": "drogas, adn, drogadicta, parálisis, guayaquileños, problema",
+    "firma": "43cb8b212359",
+    "texto": "Los mensajes atribuyen a la candidata consumo de drogas y uso de procedimientos estéticos, y presentan su parálisis facial como un pretexto para ocultarlo. Algunos también la acusan de gasto indebido de dinero público y vinculan a su partido, ADN, con actos delictivos."
    },
    "3": {
     "palabras": "peor, colorada, marido, municipio, trata, debate",
@@ -50,6 +60,11 @@
    }
   },
   "Fiorella Ycaza": {
+   "0": {
+    "palabras": "esposa, correista, esposo, delincuente, correístas, voten",
+    "firma": "b6387d05197f",
+    "texto": "Llaman a no votar por ella presentándola como corrupta y correísta, y derivan esa acusación de su condición de esposa de un hombre al que describen como condenado a prisión por robo. Le atribuyen la intención de continuar esas mismas prácticas de corrupción."
+   },
    "1": {
     "palabras": "guayaquil, modelo, propuestas, continuar, preguntas, trabajo",
     "firma": "d6cf71dd44c4",
@@ -59,6 +74,11 @@
     "palabras": "marido, dinero, chimichurri, amante, paso, icaza",
     "firma": "c31404a3d398",
     "texto": "La vinculan con el caso por presunto lavado de dinero en que fue procesada la mujer señalada como amante de su esposo, le auguran prisión y atribuyen su candidatura a buscar inmunidad o vengarse de una infidelidad, presentándola como mujer engañada."
+   },
+   "3": {
+    "palabras": "prófugo, campaña, correa, contrabandista, política, debate",
+    "firma": "9e938d77df32",
+    "texto": "La presentan como candidata subordinada a Rafael Correa, a quien califican de prófugo, y le atribuyen complicidad y encubrimiento de su esposo, acusado de contrabando de combustible. Además, cuestionan su desempeño en el debate por la Alcaldía de Guayaquil y la acusan de eludir espacios de confrontación."
    },
    "4": {
     "palabras": "parada, chica, mal, idea",
@@ -71,6 +91,11 @@
     "palabras": "guayas, guayaquil, gobierno, correista, noboa, junto",
     "firma": "7c118f82a59c",
     "texto": "La presentan como figura correísta opuesta al gobierno de Noboa, le atribuyen una salida del cargo en 2018 por supuesta conspiración y cuestionan su candidatura en Guayas tachando de populistas sus propuestas sobre tarifas eléctricas y negando su conocimiento sobre emergencias climáticas."
+   },
+   "1": {
+    "palabras": "delincuentes, delincuente, ratas, miserables, cárcel, sinvergüenza",
+    "firma": "308224b15ad4",
+    "texto": "Presentan a la candidata y a su entorno político correísta como una organización delictiva, le atribuyen corrupción, sobreprecios, coimas y cobro de diezmos, exigen su encarcelamiento y descalifican su apariencia física y su edad para deslegitimar sus reclamos públicos."
    },
    "2": {
     "palabras": "correismo, prófugo, correa, candidatos, delincuencial, rafael",
@@ -85,6 +110,11 @@
   },
   "Yadira Bayas": {},
   "Roberta Zambrano": {
+   "0": {
+    "palabras": "esmeraldas, copiona, noboa, corrupta, política, gane",
+    "firma": "2c5b7465c389",
+    "texto": "La presentan como candidata corrupta del gobierno de Noboa, le atribuyen negociados, falta de gestión y haber pedido fondos de instituciones a la ministra Nataly Morillo, y llaman al electorado de Esmeraldas a no votar por ella, con descalificaciones sobre su edad y su persona."
+   },
    "1": {
     "palabras": "adn, parece, credibilidad",
     "firma": "4aebf052ce19",
@@ -117,6 +147,11 @@
     "palabras": "candidatos, bueno, queda, buena, papel",
     "firma": "aee521013613",
     "texto": "La presentan como una figura que finge una imagen de rectitud ante el electorado y le atribuyen mentir y un uso indebido del carné de discapacidad. La atacan con animalizaciones, alusiones sexuales, vínculos con el narcotráfico y burlas sobre su edad y su presunta discapacidad."
+   },
+   "4": {
+    "palabras": "discapacitada, peor, correistas, menos, cae",
+    "firma": "91eb1323b479",
+    "texto": "Los mensajes la descalifican por su afiliación correísta, a la que asocian con el narcotráfico, y desacreditan su capacidad aludiendo a una discapacidad. La presentan como la peor opción electoral y la vinculan con supuestas irregularidades atribuidas a su esposo."
    }
   },
   "Diana Caiza": {}
