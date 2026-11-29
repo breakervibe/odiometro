@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T10:36-05:00",
+ "generado": "2026-11-29T10:52-05:00",
  "modelo": "claude-opus-5-5",
  "candidatas": {
   "Giovanna Ubidia": {
@@ -74,6 +74,11 @@
     "palabras": "parada, chica, mal, idea",
     "firma": "0bf693b27631",
     "texto": "Los mensajes la presentan como incapaz y sin preparación para el cargo: cuestionan su expresión en entrevistas, su desconocimiento de la administración pública y su falta de experiencia. Le atribuyen depender de asesores y la infantilizan, comparándola desfavorablemente con alcaldes anteriores de Guayaquil."
+   },
+   "4": {
+    "palabras": "tenía, dar, mujer, verdad",
+    "firma": "8b7f403fef47",
+    "texto": "Cuestionan su capacidad para gobernar, presentándola como dependiente de papeles leídos en el debate y sin dominio de los temas, con su condición de mujer como argumento. La vinculan con Rafael Correa y la Revolución Ciudadana, y a su esposo con el financiamiento de ese líder."
    }
   },
   "Sofía Espín": {
