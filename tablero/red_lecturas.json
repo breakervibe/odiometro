@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-28T23:50-05:00",
+ "generado": "2026-11-29T00:02-05:00",
  "modelo": "claude-opus-5-5",
  "candidatas": {
   "Giovanna Ubidia": {
@@ -38,6 +38,11 @@
   },
   "Carla Larrea": {},
   "Cynthia Viteri": {
+   "0": {
+    "palabras": "guayaquil, menos, ciudad, corrupta, vieja, drogadicta",
+    "firma": "04ee4128e823",
+    "texto": "La presentan como una exalcaldesa corrupta e inepta, rechazada por la ciudadanía de Guayaquil, y anticipan su encarcelamiento. Además, la descalifican por su edad, le atribuyen consumo de drogas y cuestionan su alianza con ADN."
+   },
    "1": {
     "palabras": "avezada, campañas, gordita, políticas",
     "firma": "d851a8c021e1",
@@ -47,9 +52,19 @@
     "palabras": "peor, colorada, marido, quiero, municipio, trata",
     "firma": "42a7a90669d3",
     "texto": "Los mensajes le atribuyen haber colocado a su esposo en el municipio y haberse beneficiado de su gestión, la presentan como la peor alcaldesa de Guayaquil y la ridiculizan por su desempeño en el debate, con alusiones a su vida sentimental y a su supuesta inestabilidad."
+   },
+   "3": {
+    "palabras": "drogas, adn, parálisis, problema, hablar, facial",
+    "firma": "f637635ec121",
+    "texto": "Los mensajes se centran en su rostro y su forma de hablar tras la parálisis facial que ella misma relató: le atribuyen secuelas de un derrame cerebral o del uso de tratamientos estéticos, y cuestionan su capacidad política a partir de su apariencia y su salud."
    }
   },
   "Fiorella Ycaza": {
+   "0": {
+    "palabras": "guayaquil, propuestas, modelo, continuar, preguntas, correa",
+    "firma": "d42370618bf7",
+    "texto": "Cuestionan su capacidad para gobernar Guayaquil, alegando que evade preguntas, carece de propuestas, formación y experiencia, y rehúye espacios de debate. La presentan como candidata subordinada a Rafael Correa y sugieren que su esposo la asesoraría desde prisión."
+   },
    "1": {
     "palabras": "marido, dinero, chimichurri, amante, paso, icaza",
     "firma": "c31404a3d398",
@@ -59,6 +74,11 @@
     "palabras": "esposa, prófugo, campaña, contrabandista, alguien, política",
     "firma": "cd3eff1cf097",
     "texto": "La reducen a su condición de esposa de un hombre al que señalan como contrabandista y corrupto, niegan que tenga méritos propios para la alcaldía de Guayaquil y deslegitiman su candidatura por el respaldo de un político prófugo, exigiendo su inhabilitación."
+   },
+   "3": {
+    "palabras": "esposo, correista, correístas, delincuente, cachuda, preso",
+    "firma": "08c5f8d65513",
+    "texto": "Los mensajes la presentan como corrupta y vinculada al correísmo, y la deslegitiman a través de su esposo, a quien describen como condenado y encarcelado por robo, para sostener que ella continuará esas prácticas y llamar a no votar por ella."
    },
    "4": {
     "palabras": "parada, chica, mal, idea",
@@ -90,6 +110,16 @@
   },
   "Yadira Bayas": {},
   "Roberta Zambrano": {
+   "0": {
+    "palabras": "esmeraldas, noboa, copiona, corrupta, política, debe",
+    "firma": "3dc6d63e51a1",
+    "texto": "La presentan como candidata corrupta del gobierno de Daniel Noboa, le atribuyen negociados, falta de gestión y pedidos de dinero a la ministra Nataly Morillo, la asocian con narcotráfico y lavado, e insinúan una relación sentimental con el presidente para desacreditarla."
+   },
+   "1": {
+    "palabras": "adn, parece, credibilidad",
+    "firma": "4aebf052ce19",
+    "texto": "Le niegan credibilidad y la asocian con mentira, engaño y robo atribuidos a ADN; además cuestionan su carácter y apariencia con descalificaciones de género, su gestión en Esmeraldas, su origen en el PRE y la comparan desfavorablemente con otras políticas."
+   },
    "2": {
     "palabras": "merece, vulgar, esmeraldeños",
     "firma": "17024987bfa4",
@@ -112,6 +142,11 @@
     "palabras": "campaña, parece, pura, verdadera",
     "firma": "7d226fbd27ca",
     "texto": "La presentan como oportunista e insincera, que fingiría una imagen amable y críticas al municipio sólo por la campaña; cuestionan su discapacidad declarada, la acusan de dividir el voto de izquierda, de servir al gobierno y de financiamiento irregular."
+   },
+   "3": {
+    "palabras": "guayaquil, fiorella, noboa, mejor, ycaza, chimbadora",
+    "firma": "8b631070469d",
+    "texto": "La presentan como una candidata funcional al gobierno de Noboa y a ADN, colocada para dividir el voto, y le reprochan haber guardado silencio ante las medidas contra Guayaquil, mientras promueven a Fiorella Ycaza; algunos mensajes recurren además a burlas sobre discapacidad."
    },
    "4": {
     "palabras": "candidatos, bueno, queda, buena, papel",
