@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T00:48-05:00",
+ "generado": "2026-11-29T01:03-05:00",
  "modelo": "claude-opus-5-5",
  "candidatas": {
   "Giovanna Ubidia": {
@@ -42,11 +42,6 @@
     "palabras": "avezada, campañas, gordita, políticas",
     "firma": "d851a8c021e1",
     "texto": "Los mensajes asocian su figura con prácticas de campaña presentadas como calculadas o astutas, y combinan esa crítica con alusiones despectivas a su aspecto físico."
-   },
-   "2": {
-    "palabras": "peor, marido, colorada, quiero, municipio, trata",
-    "firma": "42a7a90669d3",
-    "texto": "Los mensajes le atribuyen haber colocado a su esposo en el municipio y haberse beneficiado de su gestión, la presentan como la peor alcaldesa de Guayaquil y la ridiculizan por su desempeño en el debate, con alusiones a su vida sentimental y a su supuesta inestabilidad."
    },
    "3": {
     "palabras": "drogas, adn, parálisis, problema, hablar, facial",
