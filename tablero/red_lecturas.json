@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T11:50-05:00",
+ "generado": "2026-11-29T12:04-05:00",
  "modelo": "claude-opus-5-5",
  "candidatas": {
   "Giovanna Ubidia": {
@@ -48,6 +48,11 @@
     "firma": "d851a8c021e1",
     "texto": "Los mensajes asocian su figura con prácticas de campaña presentadas como calculadas o astutas, y combinan esa crítica con alusiones despectivas a su aspecto físico."
    },
+   "2": {
+    "palabras": "drogas, adn, parálisis, problema, hablar, facial",
+    "firma": "66e72b2c7fe9",
+    "texto": "Los mensajes se centran en su rostro y su forma de hablar: atribuyen la parálisis facial a retoques estéticos, especulan con un derrame cerebral y presentan su salud o su apariencia como prueba de incapacidad política, desplazando el debate hacia su cuerpo."
+   },
    "3": {
     "palabras": "peor, colorada, marido, municipio, trata, debate",
     "firma": "430cce06df42",
@@ -55,10 +60,25 @@
    }
   },
   "Fiorella Ycaza": {
+   "0": {
+    "palabras": "esposa, correista, delincuente, correístas, voten, rrupt",
+    "firma": "9d78693f2567",
+    "texto": "Los mensajes llaman a no votar por ella, la presentan como corrupta por su afiliación correísta y la descalifican a través de su esposo, al que describen como condenado por robo, para atribuirle que también robará en el cargo."
+   },
+   "1": {
+    "palabras": "guayaquil, modelo, propuestas, continuar, preguntas, trabajo",
+    "firma": "d6cf71dd44c4",
+    "texto": "La presentan como improvisada y sin experiencia en gestión pública para administrar Guayaquil, reducen su trayectoria a haber sido modelo y la acusan de evadir preguntas sobre sus propuestas. También la vinculan con Rafael Correa y con la condena de su esposo."
+   },
    "2": {
     "palabras": "marido, dinero, chimichurri, amante, paso, icaza",
     "firma": "c31404a3d398",
     "texto": "La vinculan con el caso por presunto lavado de dinero en que fue procesada la mujer señalada como amante de su esposo, le auguran prisión y atribuyen su candidatura a buscar inmunidad o vengarse de una infidelidad, presentándola como mujer engañada."
+   },
+   "3": {
+    "palabras": "prófugo, campaña, correa, contrabandista, política, delincuentes",
+    "firma": "9494a7b06f3d",
+    "texto": "La presentan como una candidata sin criterio propio, subordinada a Rafael Correa, a quien llaman prófugo, y la vinculan con el contrabando de combustible atribuido a su esposo y con lavado de activos. Cuestionan su experiencia para gobernar Guayaquil y piden su inhabilitación."
    },
    "4": {
     "palabras": "parada, chica, mal, idea",
@@ -117,6 +137,16 @@
     "palabras": "campaña, parece, odio, pura, cambia, verdadera",
     "firma": "b94bca6faec6",
     "texto": "La presentan como insincera, con una amabilidad fingida solo durante la campaña que ocultaría un carácter hostil, y le atribuyen un uso indebido de su carné de discapacidad. Además, la acusan de cambiar de postura frente al municipio y de buscar dividir el voto de la izquierda."
+   },
+   "2": {
+    "palabras": "correa, correismo, rafael",
+    "firma": "619b1216823a",
+    "texto": "La presentan como una carta oculta o caballo de Troya de Rafael Correa y el correísmo, vinculada a supuestas redes mafiosas que financiarían a la izquierda; le atribuyen defender a delincuentes y la agrupan con otros candidatos correístas como amenaza para Guayaquil."
+   },
+   "3": {
+    "palabras": "fiorella, guayaquil, ycaza, noboa, mejor, marihuanera",
+    "firma": "d6aea6b1e355",
+    "texto": "La presentan como subordinada al gobierno de Noboa y la acusan de no haber defendido a Guayaquil ante un bloqueo atribuido a ese gobierno. Otros mensajes la equiparan con Fiorella Ycaza como correísta e invocan una discapacidad para burlarse de ella."
    },
    "4": {
     "palabras": "candidatos, bueno, queda, buena, papel",
