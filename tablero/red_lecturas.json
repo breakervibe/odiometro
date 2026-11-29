@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T07:23-05:00",
+ "generado": "2026-11-29T08:42-05:00",
  "modelo": "claude-opus-5-5",
  "candidatas": {
   "Giovanna Ubidia": {
@@ -48,15 +48,10 @@
     "firma": "d851a8c021e1",
     "texto": "Los mensajes asocian su figura con prácticas de campaña presentadas como calculadas o astutas, y combinan esa crítica con alusiones despectivas a su aspecto físico."
    },
-   "2": {
-    "palabras": "peor, marido, colorada, municipio, trata, debate",
+   "3": {
+    "palabras": "peor, colorada, marido, municipio, trata, debate",
     "firma": "430cce06df42",
     "texto": "Le atribuyen haber favorecido a su esposo con un puesto en el municipio y beneficio económico, y descalifican su gestión como alcaldesa; además la atacan por su vida sentimental, ridiculizan su apariencia y estabilidad mental y celebran su supuesta derrota en el debate."
-   },
-   "3": {
-    "palabras": "drogas, adn, parálisis, problema, hablar, facial",
-    "firma": "f637635ec121",
-    "texto": "Los mensajes se centran en su rostro y su forma de hablar tras la parálisis facial que ella misma relató: le atribuyen secuelas de un derrame cerebral o del uso de tratamientos estéticos, y cuestionan su capacidad política a partir de su apariencia y su salud."
    }
   },
   "Fiorella Ycaza": {
@@ -75,15 +70,10 @@
     "firma": "c31404a3d398",
     "texto": "La vinculan con el caso por presunto lavado de dinero en que fue procesada la mujer señalada como amante de su esposo, le auguran prisión y atribuyen su candidatura a buscar inmunidad o vengarse de una infidelidad, presentándola como mujer engañada."
    },
-   "3": {
+   "4": {
     "palabras": "parada, chica, mal, idea",
     "firma": "0bf693b27631",
     "texto": "Los mensajes la presentan como incapaz y sin preparación para el cargo: cuestionan su expresión en entrevistas, su desconocimiento de la administración pública y su falta de experiencia. Le atribuyen depender de asesores y la infantilizan, comparándola desfavorablemente con alcaldes anteriores de Guayaquil."
-   },
-   "4": {
-    "palabras": "tenía, dar, verdad, mujer",
-    "firma": "8b7f403fef47",
-    "texto": "Cuestionan su capacidad para gobernar, presentándola como dependiente de papeles leídos en el debate y sin dominio de los temas, con su condición de mujer como argumento. La vinculan con Rafael Correa y la Revolución Ciudadana, y a su esposo con el financiamiento de ese líder."
    }
   },
   "Sofía Espín": {
@@ -101,11 +91,6 @@
     "palabras": "correismo, prófugo, correa, candidatos, delincuencial, rafael",
     "firma": "60968473b095",
     "texto": "Los mensajes la presentan como pieza del correísmo, subordinada a Rafael Correa, a quien llaman prófugo, y extienden a ella y a los candidatos de la RC5 acusaciones de corrupción y criminalidad. También cuestionan su capacidad, calificando de irrealizable su propuesta vial."
-   },
-   "3": {
-    "palabras": "energía, eléctrica, pagar, gratis",
-    "firma": "0d676a2044f4",
-    "texto": "Ridiculizan la supuesta oferta de electricidad gratuita que atribuyen a Sofía Espín y Alberto Cajamarca, presentándola como engaño populista e incoherente con su discurso sobre los ricos, y la descalifican aludiendo a su destitución y vinculándola sexualmente con Jorge Glas."
    }
   },
   "Yadira Bayas": {},
