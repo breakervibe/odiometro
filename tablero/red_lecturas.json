@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T21:13-05:00",
+ "generado": "2026-11-29T21:32-05:00",
  "modelo": "claude-opus-5-5",
  "candidatas": {
   "Giovanna Ubidia": {
@@ -14,7 +14,7 @@
     "texto": "La presentan como subordinada de Daniel Noboa, a quien llaman presidente vinculado al narcotráfico, y le atribuyen actuar por dinero y por complacerlo. Cuestionan su capacidad intelectual para un cargo político y describen sus propuestas como un saqueo de recursos públicos."
    },
    "2": {
-    "palabras": "adn, igual, miserables, mentirosa, sinvergüenzas, ratas",
+    "palabras": "adn, igual, mentirosa, miserables, sinvergüenzas, ratas",
     "firma": "d2a54add1eb4",
     "texto": "Los mensajes atacan a la candidata a través de su partido, ADN, al que presentan como una organización corrupta que miente y busca enriquecerse con recursos públicos. Le atribuyen falta de honestidad y llaman a no votar por ella ni por sus aliados, incluido Daniel Noboa."
    },
@@ -43,15 +43,10 @@
     "firma": "4d972098c3a3",
     "texto": "Rechazan su candidatura a la Alcaldía de Guayaquil: le atribuyen corrupción, procesos fiscales e incapacidad, y la responsabilizan del deterioro de la ciudad, presentando su alianza con ADN como un lavado de imagen. La descalifican además por su edad, con insinuaciones sexuales y de consumo de drogas, y a través de su esposo."
    },
-   "1": {
+   "2": {
     "palabras": "avezada, campañas, gordita, políticas",
     "firma": "d851a8c021e1",
     "texto": "Los mensajes asocian su figura con prácticas de campaña presentadas como calculadas o astutas, y combinan esa crítica con alusiones despectivas a su aspecto físico."
-   },
-   "2": {
-    "palabras": "drogadicta, drogas, adn, parálisis, guayaquileños, problema",
-    "firma": "43cb8b212359",
-    "texto": "Los mensajes atribuyen a la candidata consumo de drogas y uso de procedimientos estéticos, y presentan su parálisis facial como un pretexto para ocultarlo. Algunos también la acusan de gasto indebido de dinero público y vinculan a su partido, ADN, con actos delictivos."
    },
    "3": {
     "palabras": "peor, colorada, marido, municipio, trata, debate",
@@ -95,11 +90,6 @@
   },
   "Yadira Bayas": {},
   "Roberta Zambrano": {
-   "0": {
-    "palabras": "esmeraldas, copiona, noboa, corrupta, política, gane",
-    "firma": "2c5b7465c389",
-    "texto": "La presentan como candidata corrupta del gobierno de Noboa, le atribuyen negociados, falta de gestión y haber pedido fondos de instituciones a la ministra Nataly Morillo, y llaman al electorado de Esmeraldas a no votar por ella, con descalificaciones sobre su edad y su persona."
-   },
    "1": {
     "palabras": "adn, parece, credibilidad",
     "firma": "4aebf052ce19",
