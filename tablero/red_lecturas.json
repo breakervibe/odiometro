@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T23:54-05:00",
+ "generado": "2026-11-30T00:12-05:00",
  "modelo": "claude-opus-5-5",
  "candidatas": {
   "Giovanna Ubidia": {
@@ -34,6 +34,11 @@
     "palabras": "ricaurte, moza, man, queremos, antonio",
     "firma": "9adbdf46e2ba",
     "texto": "Le atribuyen una supuesta relación sentimental con Antonio Ricaurte y la presentan como su amante, usando esa versión para cuestionar su moralidad, su idoneidad para el cargo y su notoriedad política, y le exigen explicaciones sobre su pasado."
+   },
+   "1": {
+    "palabras": "política, vieja, lleva",
+    "firma": "5e01694bec47",
+    "texto": "Los mensajes la acusan de incoherencia por criticar a la «vieja política» cuando, según sostienen, lleva años ejerciéndola, y la presentan como parte de ella. Algunos añaden alusiones a su vida sentimental con un político para desacreditarla."
    }
   },
   "Carla Larrea": {},
@@ -59,7 +64,33 @@
     "texto": "Le atribuyen haber favorecido a su esposo con un puesto en el municipio y beneficio económico, y descalifican su gestión como alcaldesa; además la atacan por su vida sentimental, ridiculizan su apariencia y estabilidad mental y celebran su supuesta derrota en el debate."
    }
   },
-  "Fiorella Ycaza": {},
+  "Fiorella Ycaza": {
+   "0": {
+    "palabras": "marido, esposo, dinero, chimichurri, amante, paso",
+    "firma": "5373eb4074dd",
+    "texto": "La vinculan con la presunta trama de lavado de dinero atribuida a su esposo y la ridiculizan como esposa engañada a partir de la detención de una supuesta amante de él. Le atribuyen buscar la alcaldía para eludir su propio proceso judicial y le anticipan la cárcel."
+   },
+   "1": {
+    "palabras": "esposa, correista, delincuente, correístas, voten, rrupt",
+    "firma": "2d464092c24b",
+    "texto": "Los mensajes llaman a no votar por ella, la presentan como corrupta por su filiación correísta y la descalifican por ser esposa de un hombre al que describen como condenado a prisión por robo, atribuyéndole por extensión la intención de seguir robando."
+   },
+   "2": {
+    "palabras": "parada, chica, modelo, propuestas, continuar, preguntas",
+    "firma": "f4740700ed4f",
+    "texto": null
+   },
+   "3": {
+    "palabras": "guayaquil, combustible, caso, viteri, pendeja, mujer",
+    "firma": "808412b260b6",
+    "texto": "La vinculan con el contrabando de combustible atribuido a su esposo y le reprochan buscar inmunidad. Cuestionan su preparación al reducir su trayectoria al modelaje, la presentan como subordinada del correísmo y la comparan desfavorablemente con Cynthia Viteri."
+   },
+   "4": {
+    "palabras": "prófugo, campaña, correa, cachuda, cobarde, contrabandista",
+    "firma": "abc9f22a5d72",
+    "texto": "La presentan como candidata subordinada a Rafael Correa, a quien califican de prófugo, y le atribuyen complicidad con su esposo en un presunto contrabando de combustible; además la tachan de cobarde por evitar entrevistas tras el debate y descalifican su capacidad para gobernar Guayaquil."
+   }
+  },
   "Sofía Espín": {
    "0": {
     "palabras": "guayas, guayaquil, gobierno, correista, noboa, junto",
@@ -84,6 +115,16 @@
   },
   "Yadira Bayas": {},
   "Roberta Zambrano": {
+   "0": {
+    "palabras": "esmeraldas, fin, noboa, ganar, buena, bello",
+    "firma": "06227da615e1",
+    "texto": "Los mensajes rechazan su candidatura en Esmeraldas, la acusan de corrupción, negociados y falta de gestión, la asocian con Noboa y desean su derrota y fin político, a veces equiparándola con otros candidatos como Cynthia Viteri o Jadira Bayas."
+   },
+   "1": {
+    "palabras": "vulgar, bucaram, elsa, merece, mujer, mejor",
+    "firma": "29b759a5fcac",
+    "texto": "Los mensajes la presentan como una mujer vulgar y carente de preparación, la comparan con Elsa Bucaram y le atribuyen haber copiado en la universidad, cuestionando su autoridad para denunciar plagios y declarándola indigna de la alcaldía de Esmeraldas."
+   },
    "2": {
     "palabras": "adn, parece, credibilidad",
     "firma": "4aebf052ce19",
@@ -92,6 +133,16 @@
   },
   "Marciana Valdivieso": {},
   "Mónica Luzárraga": {
+   "0": {
+    "palabras": "discapacidad, campaña, carnet, parece, lumbar, milagro",
+    "firma": "e51ac6e6c474",
+    "texto": "Cuestionan la legitimidad de su carnet de discapacidad por una afección lumbar y contrastan su actividad física en campaña para insinuar que obtuvo el beneficio de forma indebida. Algunos mensajes también presentan la propia condición de discapacidad como motivo para no votar por ella."
+   },
+   "1": {
+    "palabras": "fiorella, ycaza, guayaquil, noboa, viteri, mejor",
+    "firma": "9c78a8eede22",
+    "texto": "La presentan como candidata incapaz impuesta por Rafael Correa en razón de su esposo, se burlan de una discapacidad y le atribuyen sumisión y no haber defendido a Guayaquil frente al gobierno de Noboa, equiparándola con Fiorella Ycaza."
+   },
    "2": {
     "palabras": "correa, correismo, rafael",
     "firma": "619b1216823a",
