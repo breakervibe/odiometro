@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T05:59-05:00",
+ "generado": "2026-11-30T06:18-05:00",
  "modelo": "claude-opus-5-5",
  "candidatas": {
   "Giovanna Ubidia": {
@@ -7,6 +7,11 @@
     "palabras": "sinvergüenza, salud, hablar, nivel, iess, niunsolovotoparaadn",
     "firma": "e4c5b0ed599e",
     "texto": "Cuestionan su legitimidad para proponer mejoras en salud desde la Prefectura, como abrir centros de salud las 24 horas, al responsabilizar a ADN y al Gobierno nacional del deterioro del sistema público de salud. La presentan como subordinada al presidente, inexperta y oportunista."
+   },
+   "1": {
+    "palabras": "adn, igual, mierda, perder, país, mentirosa",
+    "firma": "4047895aff75",
+    "texto": "Los mensajes la vinculan con ADN, presentado como un grupo de delincuentes que busca apropiarse de recursos públicos, y le atribuyen mentir y representar el deterioro del país, incluida la crisis sanitaria. También le atribuyen haber saboteado candidaturas y anticipan su derrota electoral."
    },
    "2": {
     "palabras": "noboa, candidatos, narco, menos, repudian, dinero",
@@ -60,15 +65,30 @@
    }
   },
   "Fiorella Ycaza": {
+   "0": {
+    "palabras": "esposa, correista, delincuente, campaña, correístas, voten",
+    "firma": "154a0d9e243b",
+    "texto": "Los mensajes llaman a no votar por ella en Guayaquil, la vinculan al correísmo y la presentan como corrupta por ser esposa de un hombre al que describen como condenado a prisión por robo. Le atribuyen así la intención de seguir robando si es elegida."
+   },
+   "1": {
+    "palabras": "guayaquil, combustible, caso, viteri, pendeja, hablando",
+    "firma": "d6ed09d4a54a",
+    "texto": "Los mensajes la vinculan con el contrabando de combustible atribuido a la administración municipal de Guayaquil y la presentan como encubridora. También destacan su procesamiento judicial por presunto lavado de activos, cuestionan quién decidiría realmente si gana y le niegan legitimidad para hablar por la ciudad."
+   },
    "2": {
-    "palabras": "marido, esposo, dinero, chimichurri, amante, icaza",
+    "palabras": "marido, esposo, dinero, chimichurri, amante, paso",
     "firma": "5373eb4074dd",
     "texto": "La vinculan con la presunta trama de lavado de dinero atribuida a su esposo y la ridiculizan como esposa engañada a partir de la detención de una supuesta amante de él. Le atribuyen buscar la alcaldía para eludir su propio proceso judicial y le anticipan la cárcel."
    },
    "3": {
     "palabras": "parada, chica, modelo, propuestas, continuar, preguntas",
     "firma": "f4740700ed4f",
-    "texto": null
+    "texto": "La presentan como incapaz de articular ideas y de responder preguntas sobre sus propuestas, y descalifican su trayectoria reduciéndola a un pasado como modelo. Otros mensajes le atribuyen afinidad delictiva y la acusan de buscar la Alcaldía para continuar un legado de corrupción."
+   },
+   "4": {
+    "palabras": "prófugo, correa, cobarde, tenía, debate, rafael",
+    "firma": "d3a671bfef0a",
+    "texto": "La presentan como una candidata subordinada a Rafael Correa, impulsada solo tras la detención de su esposo. Cuestionan su desempeño en el debate, le atribuyen cobardía por rechazar entrevistas y vinculan a su entorno con el tráfico de combustible."
    }
   },
   "Sofía Espín": {
@@ -95,6 +115,11 @@
   },
   "Yadira Bayas": {},
   "Roberta Zambrano": {
+   "0": {
+    "palabras": "esmeraldas, fin, bello, ganar, buena, pierde",
+    "firma": "a2e0118d5e72",
+    "texto": "Los mensajes anticipan y desean su derrota electoral en Esmeraldas, reclamando su fin político. La presentan como corrupta, le atribuyen negociados y ausencia de gestión en la provincia, la equiparan con Noboa y cuestionan su trayectoria y a quienes la apoyan con su voto."
+   },
    "1": {
     "palabras": "vulgar, bucaram, mujer, elsa, merece, mejor",
     "firma": "29b759a5fcac",
@@ -109,24 +134,29 @@
   "Marciana Valdivieso": {},
   "Mónica Luzárraga": {
    "0": {
-    "palabras": "discapacidad, campaña, carnet, parece, lumbar, milagro",
-    "firma": "e51ac6e6c474",
-    "texto": "Cuestionan la legitimidad de su carnet de discapacidad por una afección lumbar y contrastan su actividad física en campaña para insinuar que obtuvo el beneficio de forma indebida. Algunos mensajes también presentan la propia condición de discapacidad como motivo para no votar por ella."
+    "palabras": "discapacidad, carnet, alguien, lumbar, milagro, sale",
+    "firma": "09ab680c732e",
+    "texto": "Le atribuyen haber obtenido de forma indebida un carnet de discapacidad para acceder a beneficios y ventajas en concursos, y cuestionan su idoneidad para la alcaldía. La desacreditan con burlas sobre su condición física, su apariencia y su afiliación correísta."
+   },
+   "1": {
+    "palabras": "fiorella, ycaza, guayaquil, chimbadora, noboa, viteri",
+    "firma": "44f7251dfb26",
+    "texto": "La presentan como candidata que divide el voto en favor del gobierno de Noboa y que calló ante el bloqueo a Guayaquil. Cuestionan su capacidad, atribuyen su candidatura a su esposo y a Rafael Correa, y se burlan de una discapacidad."
    },
    "2": {
+    "palabras": "campaña, parece, odio, pura, cambia, verdadera",
+    "firma": "b94bca6faec6",
+    "texto": "La presentan como insincera, con una amabilidad fingida solo durante la campaña que ocultaría un carácter hostil, y le atribuyen un uso indebido de su carné de discapacidad. Además, la acusan de cambiar de postura frente al municipio y de buscar dividir el voto de la izquierda."
+   },
+   "3": {
     "palabras": "correa, correismo, rafael",
     "firma": "619b1216823a",
     "texto": "La presentan como una carta oculta o caballo de Troya de Rafael Correa y el correísmo, vinculada a supuestas redes mafiosas que financiarían a la izquierda; le atribuyen defender a delincuentes y la agrupan con otros candidatos correístas como amenaza para Guayaquil."
    },
-   "3": {
+   "4": {
     "palabras": "peor, correistas, discapacitada, menos, cae",
     "firma": "91eb1323b479",
     "texto": "Los mensajes la descalifican por su afiliación correísta, a la que asocian con el narcotráfico, y desacreditan su capacidad aludiendo a una discapacidad. La presentan como la peor opción electoral y la vinculan con supuestas irregularidades atribuidas a su esposo."
-   },
-   "4": {
-    "palabras": "candidatos, bueno, queda, buena, papel",
-    "firma": "aee521013613",
-    "texto": "La presentan como una figura que finge una imagen de rectitud ante el electorado y le atribuyen mentir y un uso indebido del carné de discapacidad. La atacan con animalizaciones, alusiones sexuales, vínculos con el narcotráfico y burlas sobre su edad y su presunta discapacidad."
    }
   },
   "Diana Caiza": {}
