@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T00:26-05:00",
+ "generado": "2026-11-30T00:52-05:00",
  "modelo": "claude-opus-5-5",
  "candidatas": {
   "Giovanna Ubidia": {
@@ -12,11 +12,6 @@
     "palabras": "noboa, candidatos, narco, menos, repudian, dinero",
     "firma": "a51667586d94",
     "texto": "La presentan como subordinada de Daniel Noboa, a quien llaman presidente vinculado al narcotráfico, y le atribuyen actuar por dinero y por complacerlo. Cuestionan su capacidad intelectual para un cargo político y describen sus propuestas como un saqueo de recursos públicos."
-   },
-   "2": {
-    "palabras": "adn, igual, mentirosa, miserables, sinvergüenzas, ratas",
-    "firma": "d2a54add1eb4",
-    "texto": "Los mensajes atacan a la candidata a través de su partido, ADN, al que presentan como una organización corrupta que miente y busca enriquecerse con recursos públicos. Le atribuyen falta de honestidad y llaman a no votar por ella ni por sus aliados, incluido Daniel Noboa."
    },
    "3": {
     "palabras": "cara, debate, tienes, solvencia, pichincha",
@@ -65,30 +60,10 @@
    }
   },
   "Fiorella Ycaza": {
-   "0": {
-    "palabras": "marido, esposo, dinero, chimichurri, amante, paso",
-    "firma": "5373eb4074dd",
-    "texto": "La vinculan con la presunta trama de lavado de dinero atribuida a su esposo y la ridiculizan como esposa engañada a partir de la detención de una supuesta amante de él. Le atribuyen buscar la alcaldía para eludir su propio proceso judicial y le anticipan la cárcel."
-   },
-   "1": {
-    "palabras": "esposa, correista, delincuente, correístas, voten, rrupt",
-    "firma": "2d464092c24b",
-    "texto": "Los mensajes llaman a no votar por ella, la presentan como corrupta por su filiación correísta y la descalifican por ser esposa de un hombre al que describen como condenado a prisión por robo, atribuyéndole por extensión la intención de seguir robando."
-   },
    "2": {
     "palabras": "parada, chica, modelo, propuestas, continuar, preguntas",
     "firma": "f4740700ed4f",
     "texto": null
-   },
-   "3": {
-    "palabras": "guayaquil, combustible, caso, viteri, pendeja, mujer",
-    "firma": "808412b260b6",
-    "texto": "La vinculan con el contrabando de combustible atribuido a su esposo y le reprochan buscar inmunidad. Cuestionan su preparación al reducir su trayectoria al modelaje, la presentan como subordinada del correísmo y la comparan desfavorablemente con Cynthia Viteri."
-   },
-   "4": {
-    "palabras": "prófugo, campaña, correa, cachuda, cobarde, contrabandista",
-    "firma": "abc9f22a5d72",
-    "texto": "La presentan como candidata subordinada a Rafael Correa, a quien califican de prófugo, y le atribuyen complicidad con su esposo en un presunto contrabando de combustible; además la tachan de cobarde por evitar entrevistas tras el debate y descalifican su capacidad para gobernar Guayaquil."
    }
   },
   "Sofía Espín": {
