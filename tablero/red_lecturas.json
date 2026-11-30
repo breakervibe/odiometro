@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T19:47-05:00",
+ "generado": "2026-11-29T20:03-05:00",
  "modelo": "claude-opus-5-5",
  "candidatas": {
   "Giovanna Ubidia": {
@@ -49,7 +49,7 @@
     "texto": "Los mensajes asocian su figura con prácticas de campaña presentadas como calculadas o astutas, y combinan esa crítica con alusiones despectivas a su aspecto físico."
    },
    "2": {
-    "palabras": "drogas, drogadicta, adn, parálisis, guayaquileños, problema",
+    "palabras": "drogadicta, drogas, adn, parálisis, guayaquileños, problema",
     "firma": "43cb8b212359",
     "texto": "Los mensajes atribuyen a la candidata consumo de drogas y uso de procedimientos estéticos, y presentan su parálisis facial como un pretexto para ocultarlo. Algunos también la acusan de gasto indebido de dinero público y vinculan a su partido, ADN, con actos delictivos."
    },
@@ -144,7 +144,7 @@
     "texto": "La presentan como una carta oculta o caballo de Troya de Rafael Correa y el correísmo, vinculada a supuestas redes mafiosas que financiarían a la izquierda; le atribuyen defender a delincuentes y la agrupan con otros candidatos correístas como amenaza para Guayaquil."
    },
    "4": {
-    "palabras": "peor, discapacitada, correistas, menos, cae",
+    "palabras": "peor, correistas, discapacitada, menos, cae",
     "firma": "91eb1323b479",
     "texto": "Los mensajes la descalifican por su afiliación correísta, a la que asocian con el narcotráfico, y desacreditan su capacidad aludiendo a una discapacidad. La presentan como la peor opción electoral y la vinculan con supuestas irregularidades atribuidas a su esposo."
    }
