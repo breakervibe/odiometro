@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T23:33-05:00",
+ "generado": "2026-11-29T23:54-05:00",
  "modelo": "claude-opus-5-5",
  "candidatas": {
   "Giovanna Ubidia": {
@@ -59,18 +59,7 @@
     "texto": "Le atribuyen haber favorecido a su esposo con un puesto en el municipio y beneficio económico, y descalifican su gestión como alcaldesa; además la atacan por su vida sentimental, ridiculizan su apariencia y estabilidad mental y celebran su supuesta derrota en el debate."
    }
   },
-  "Fiorella Ycaza": {
-   "1": {
-    "palabras": "esposa, correista, delincuente, correístas, voten, rrupt",
-    "firma": "9d78693f2567",
-    "texto": "Los mensajes llaman a no votar por ella, la presentan como corrupta por su afiliación correísta y la descalifican a través de su esposo, al que describen como condenado por robo, para atribuirle que también robará en el cargo."
-   },
-   "2": {
-    "palabras": "marido, dinero, chimichurri, amante, paso, icaza",
-    "firma": "c31404a3d398",
-    "texto": "La vinculan con el caso por presunto lavado de dinero en que fue procesada la mujer señalada como amante de su esposo, le auguran prisión y atribuyen su candidatura a buscar inmunidad o vengarse de una infidelidad, presentándola como mujer engañada."
-   }
-  },
+  "Fiorella Ycaza": {},
   "Sofía Espín": {
    "0": {
     "palabras": "guayas, guayaquil, gobierno, correista, noboa, junto",
@@ -95,7 +84,7 @@
   },
   "Yadira Bayas": {},
   "Roberta Zambrano": {
-   "1": {
+   "2": {
     "palabras": "adn, parece, credibilidad",
     "firma": "4aebf052ce19",
     "texto": "Le niegan credibilidad y la asocian con mentira, engaño y robo atribuidos a ADN; además cuestionan su carácter y apariencia con descalificaciones de género, su gestión en Esmeraldas, su origen en el PRE y la comparan desfavorablemente con otras políticas."
@@ -103,25 +92,20 @@
   },
   "Marciana Valdivieso": {},
   "Mónica Luzárraga": {
-   "0": {
-    "palabras": "discapacidad, carnet, lumbar, milagro, alguien, sale",
-    "firma": "09ab680c732e",
-    "texto": "Le atribuyen haber obtenido de forma indebida un carnet de discapacidad para acceder a beneficios y ventajas en concursos, y cuestionan su idoneidad para la alcaldía. La desacreditan con burlas sobre su condición física, su apariencia y su afiliación correísta."
-   },
    "2": {
-    "palabras": "campaña, parece, odio, pura, cambia, verdadera",
-    "firma": "b94bca6faec6",
-    "texto": "La presentan como insincera, con una amabilidad fingida solo durante la campaña que ocultaría un carácter hostil, y le atribuyen un uso indebido de su carné de discapacidad. Además, la acusan de cambiar de postura frente al municipio y de buscar dividir el voto de la izquierda."
-   },
-   "3": {
     "palabras": "correa, correismo, rafael",
     "firma": "619b1216823a",
     "texto": "La presentan como una carta oculta o caballo de Troya de Rafael Correa y el correísmo, vinculada a supuestas redes mafiosas que financiarían a la izquierda; le atribuyen defender a delincuentes y la agrupan con otros candidatos correístas como amenaza para Guayaquil."
    },
-   "4": {
+   "3": {
     "palabras": "peor, correistas, discapacitada, menos, cae",
     "firma": "91eb1323b479",
     "texto": "Los mensajes la descalifican por su afiliación correísta, a la que asocian con el narcotráfico, y desacreditan su capacidad aludiendo a una discapacidad. La presentan como la peor opción electoral y la vinculan con supuestas irregularidades atribuidas a su esposo."
+   },
+   "4": {
+    "palabras": "candidatos, bueno, queda, buena, papel",
+    "firma": "aee521013613",
+    "texto": "La presentan como una figura que finge una imagen de rectitud ante el electorado y le atribuyen mentir y un uso indebido del carné de discapacidad. La atacan con animalizaciones, alusiones sexuales, vínculos con el narcotráfico y burlas sobre su edad y su presunta discapacidad."
    }
   },
   "Diana Caiza": {}
