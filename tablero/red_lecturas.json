@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T06:49-05:00",
+ "generado": "2026-11-30T07:08-05:00",
  "modelo": "claude-opus-5-5",
  "candidatas": {
   "Giovanna Ubidia": {
@@ -66,17 +66,12 @@
   },
   "Fiorella Ycaza": {
    "0": {
-    "palabras": "esposa, correista, delincuente, campaña, correístas, voten",
-    "firma": "154a0d9e243b",
-    "texto": "Los mensajes llaman a no votar por ella en Guayaquil, la vinculan al correísmo y la presentan como corrupta por ser esposa de un hombre al que describen como condenado a prisión por robo. Le atribuyen así la intención de seguir robando si es elegida."
-   },
-   "1": {
     "palabras": "guayaquil, combustible, caso, viteri, pendeja, hablando",
     "firma": "d6ed09d4a54a",
     "texto": "Los mensajes la vinculan con el contrabando de combustible atribuido a la administración municipal de Guayaquil y la presentan como encubridora. También destacan su procesamiento judicial por presunto lavado de activos, cuestionan quién decidiría realmente si gana y le niegan legitimidad para hablar por la ciudad."
    },
-   "2": {
-    "palabras": "marido, esposo, dinero, chimichurri, amante, paso",
+   "1": {
+    "palabras": "marido, esposo, dinero, chimichurri, paso, amante",
     "firma": "5373eb4074dd",
     "texto": "La vinculan con la presunta trama de lavado de dinero atribuida a su esposo y la ridiculizan como esposa engañada a partir de la detención de una supuesta amante de él. Le atribuyen buscar la alcaldía para eludir su propio proceso judicial y le anticipan la cárcel."
    },
@@ -84,11 +79,6 @@
     "palabras": "parada, chica, modelo, propuestas, continuar, preguntas",
     "firma": "f4740700ed4f",
     "texto": "La presentan como incapaz de articular ideas y de responder preguntas sobre sus propuestas, y descalifican su trayectoria reduciéndola a un pasado como modelo. Otros mensajes le atribuyen afinidad delictiva y la acusan de buscar la Alcaldía para continuar un legado de corrupción."
-   },
-   "4": {
-    "palabras": "prófugo, correa, cobarde, tenía, debate, rafael",
-    "firma": "d3a671bfef0a",
-    "texto": "La presentan como una candidata subordinada a Rafael Correa, impulsada solo tras la detención de su esposo. Cuestionan su desempeño en el debate, le atribuyen cobardía por rechazar entrevistas y vinculan a su entorno con el tráfico de combustible."
    }
   },
   "Sofía Espín": {
@@ -99,8 +89,8 @@
    },
    "1": {
     "palabras": "delincuentes, delincuente, ratas, miserables, cárcel, sinvergüenza",
-    "firma": "308224b15ad4",
-    "texto": "Presentan a la candidata y a su entorno político correísta como una organización delictiva, le atribuyen corrupción, sobreprecios, coimas y cobro de diezmos, exigen su encarcelamiento y descalifican su apariencia física y su edad para deslegitimar sus reclamos públicos."
+    "firma": "72919a83d896",
+    "texto": "La presentan como delincuente que debería estar en la cárcel y la asocian con corrupción, sobreprecios y cobro de diezmos atribuidos al correísmo. La atacan como parte de un grupo político descalificado en bloque, con insultos sobre su aspecto físico y connotación sexual."
    },
    "2": {
     "palabras": "correismo, prófugo, correa, candidatos, delincuencial, rafael",
@@ -139,16 +129,11 @@
     "texto": "Le atribuyen haber obtenido de forma indebida un carnet de discapacidad para acceder a beneficios y ventajas en concursos, y cuestionan su idoneidad para la alcaldía. La desacreditan con burlas sobre su condición física, su apariencia y su afiliación correísta."
    },
    "1": {
-    "palabras": "fiorella, ycaza, guayaquil, chimbadora, noboa, viteri",
-    "firma": "44f7251dfb26",
-    "texto": "La presentan como candidata que divide el voto en favor del gobierno de Noboa y que calló ante el bloqueo a Guayaquil. Cuestionan su capacidad, atribuyen su candidatura a su esposo y a Rafael Correa, y se burlan de una discapacidad."
-   },
-   "2": {
     "palabras": "campaña, parece, odio, pura, cambia, verdadera",
     "firma": "b94bca6faec6",
     "texto": "La presentan como insincera, con una amabilidad fingida solo durante la campaña que ocultaría un carácter hostil, y le atribuyen un uso indebido de su carné de discapacidad. Además, la acusan de cambiar de postura frente al municipio y de buscar dividir el voto de la izquierda."
    },
-   "3": {
+   "2": {
     "palabras": "correa, correismo, rafael",
     "firma": "619b1216823a",
     "texto": "La presentan como una carta oculta o caballo de Troya de Rafael Correa y el correísmo, vinculada a supuestas redes mafiosas que financiarían a la izquierda; le atribuyen defender a delincuentes y la agrupan con otros candidatos correístas como amenaza para Guayaquil."
