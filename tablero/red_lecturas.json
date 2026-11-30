@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T03:36-05:00",
+ "generado": "2026-11-30T03:52-05:00",
  "modelo": "claude-opus-5-5",
  "candidatas": {
   "Giovanna Ubidia": {
@@ -95,11 +95,6 @@
   },
   "Yadira Bayas": {},
   "Roberta Zambrano": {
-   "0": {
-    "palabras": "esmeraldas, fin, noboa, ganar, buena, bello",
-    "firma": "06227da615e1",
-    "texto": "Los mensajes rechazan su candidatura en Esmeraldas, la acusan de corrupción, negociados y falta de gestión, la asocian con Noboa y desean su derrota y fin político, a veces equiparándola con otros candidatos como Cynthia Viteri o Jadira Bayas."
-   },
    "1": {
     "palabras": "vulgar, bucaram, mujer, elsa, merece, mejor",
     "firma": "29b759a5fcac",
