@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T19:01-05:00",
+ "generado": "2026-11-29T19:20-05:00",
  "modelo": "claude-opus-5-5",
  "candidatas": {
   "Giovanna Ubidia": {
@@ -138,18 +138,13 @@
     "firma": "b94bca6faec6",
     "texto": "La presentan como insincera, con una amabilidad fingida solo durante la campaña que ocultaría un carácter hostil, y le atribuyen un uso indebido de su carné de discapacidad. Además, la acusan de cambiar de postura frente al municipio y de buscar dividir el voto de la izquierda."
    },
-   "2": {
+   "3": {
     "palabras": "correa, correismo, rafael",
     "firma": "619b1216823a",
     "texto": "La presentan como una carta oculta o caballo de Troya de Rafael Correa y el correísmo, vinculada a supuestas redes mafiosas que financiarían a la izquierda; le atribuyen defender a delincuentes y la agrupan con otros candidatos correístas como amenaza para Guayaquil."
    },
-   "3": {
-    "palabras": "candidatos, bueno, queda, buena, papel",
-    "firma": "aee521013613",
-    "texto": "La presentan como una figura que finge una imagen de rectitud ante el electorado y le atribuyen mentir y un uso indebido del carné de discapacidad. La atacan con animalizaciones, alusiones sexuales, vínculos con el narcotráfico y burlas sobre su edad y su presunta discapacidad."
-   },
    "4": {
-    "palabras": "discapacitada, peor, correistas, menos, cae",
+    "palabras": "peor, discapacitada, correistas, menos, cae",
     "firma": "91eb1323b479",
     "texto": "Los mensajes la descalifican por su afiliación correísta, a la que asocian con el narcotráfico, y desacreditan su capacidad aludiendo a una discapacidad. La presentan como la peor opción electoral y la vinculan con supuestas irregularidades atribuidas a su esposo."
    }
