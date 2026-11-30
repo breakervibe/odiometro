@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T01:14-05:00",
+ "generado": "2026-11-30T01:30-05:00",
  "modelo": "claude-opus-5-5",
  "candidatas": {
   "Giovanna Ubidia": {
@@ -8,7 +8,7 @@
     "firma": "e4c5b0ed599e",
     "texto": "Cuestionan su legitimidad para proponer mejoras en salud desde la Prefectura, como abrir centros de salud las 24 horas, al responsabilizar a ADN y al Gobierno nacional del deterioro del sistema público de salud. La presentan como subordinada al presidente, inexperta y oportunista."
    },
-   "1": {
+   "2": {
     "palabras": "noboa, candidatos, narco, menos, repudian, dinero",
     "firma": "a51667586d94",
     "texto": "La presentan como subordinada de Daniel Noboa, a quien llaman presidente vinculado al narcotráfico, y le atribuyen actuar por dinero y por complacerlo. Cuestionan su capacidad intelectual para un cargo político y describen sus propuestas como un saqueo de recursos públicos."
@@ -60,7 +60,7 @@
    }
   },
   "Fiorella Ycaza": {
-   "2": {
+   "3": {
     "palabras": "parada, chica, modelo, propuestas, continuar, preguntas",
     "firma": "f4740700ed4f",
     "texto": null
@@ -91,7 +91,7 @@
   "Yadira Bayas": {},
   "Roberta Zambrano": {
    "0": {
-    "palabras": "esmeraldas, fin, noboa, ganar, buena, bello",
+    "palabras": "esmeraldas, fin, noboa, bello, ganar, buena",
     "firma": "06227da615e1",
     "texto": "Los mensajes rechazan su candidatura en Esmeraldas, la acusan de corrupción, negociados y falta de gestión, la asocian con Noboa y desean su derrota y fin político, a veces equiparándola con otros candidatos como Cynthia Viteri o Jadira Bayas."
    },
